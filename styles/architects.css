@@ -1,7 +1,5 @@
 @import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Work+Sans:ital,wght@0,100..900;1,100..900&display=swap');
 
-
-
 .work-sans-fonts {
   font-family: "Work Sans", sans-serif;
   font-optical-sizing: auto;
@@ -45,7 +43,7 @@ main{
 main > section{
     margin-top: 130px;
 }
-.our-features{
+.features{
     margin-left: 73px;
     max-width: 537px;
 }
@@ -57,6 +55,40 @@ main > section{
     font-size: 2.8rem;
     font-weight: 700;
 }
+/* feature section related style */
+#feature-section-title{
+    border-left: 5px solid #FF900E;
+    padding:20px
+}
+.features{
+    gap: 140px;
+}
+.feature-card{
+    padding: 30px;
+    box-shadow: 0 4px 30px 0 rgba(0, 0, 0, 0.06);
+    margin-bottom: 20px;
+    border-radius:8px
+}
+#experience-bedge{
+    padding: 45px 40px;
+    font-weight: 500;
+    font-size: 1.25rem;
+    margin-left:-93px;
+    margin-top:-93px;
+    
+}
+#experience-year{
+    font-weight: 700;
+    font-size: 4rem;
+}
+.feature-card .feature-title{
+    font-weight: 600;
+    font-size: 1.25rem;
+    margin-top: 0px;
+    margin-bottom: 0px;
+    
+}
+
 /* some facts related style */
 .facts-container{
     display: grid;
@@ -118,8 +150,8 @@ main > section{
 .banner-content{
     max-width: 862px;
     margin: 0 auto;
+    text-align:center
     
-
 }
 .banner-title{
     font-weight: 700;
@@ -127,9 +159,11 @@ main > section{
 }
 .banner-image{
     width: 100%;
+    margin-top:50px;
 }
 /* team and feature related style */
 .teams{
+    margin-top:50px;
     align-items: center;
 }
 .team-img-container{
@@ -153,7 +187,18 @@ main > section{
     
   filter: grayscale(100%);
 }
+.copyright{
+background-color:#FFF4E7;
+font-weight: 400;
+font-size:1.2rem;
+width: 1440px;
+height: 100px;
+margin: 0 auto;
+text-align: centre;
+justify-content: center;
+align-items: center;
 
+}
 /* responsive media query */
 /* for small device */
 @media screen and (max-width:576px){
@@ -165,7 +210,7 @@ main > section{
     .team-img-container,
      .facts-container,
      .sponsor-companies{
-        grid-template-columns: repeat(1,1fr);
+    grid-template-columns: repeat(1,1fr);
     }
     .facts-container{
         justify-items: center;
@@ -178,18 +223,26 @@ main > section{
     .our-features{
         margin-left: 20px;
     }
+    #experience-bedge{
+        margin-top:20px;
+        margin-left: 20px;
+    }
 }
 /* for medium size device */
 @media screen and (min-width:576px) and (max-width:768px){
     .teams{
         flex-direction: column;
     }
-    .our-features{
+    .features{
         margin: 50px auto;
     }
     .sponsor-companies, .facts-container{
         grid-template-columns: repeat(2,1fr);
         gap:50px;
         justify-items: center;
+    }
+    #experience-bedge{
+        margin-top:20px;
+        margin-left: 20px;
     }
 }
